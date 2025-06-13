@@ -44,7 +44,7 @@ export function Container() {
           </div>
           <div className='container__zoomed_image'>
             <div className='container__zoomed_image_content'>
-              <ReactImageZoom ref={refContainer} {...zoomProps} />
+              <ReactImageZoom ref={refContainer} alt="Image" {...zoomProps} />
             </div>
           </div>
         </div>
