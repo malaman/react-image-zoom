@@ -55,7 +55,8 @@ ReactImageZoom.propTypes = {
   offset: PropTypes.object,
   zoomStyle: PropTypes.string,
   zoomLensStyle: PropTypes.string,
-  zoomPosition: PropTypes.oneOf(['top', 'left', 'bottom', 'right', 'original'])
+  zoomPosition: PropTypes.oneOf(['top', 'left', 'bottom', 'right', 'original']),
+  alt: PropTypes.string,
 };
 
 export default ReactImageZoom;
